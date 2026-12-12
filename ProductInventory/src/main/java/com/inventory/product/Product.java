@@ -1,4 +1,4 @@
-package com.product.self;
+package src.main.java.com.inventory.product;
 
 import java.math.BigDecimal;
 
@@ -10,7 +10,7 @@ public class Product {
     private String category;
     private boolean active;
 
-    Product(Long id, String name, BigDecimal price, int quantity, String category, boolean active) {
+    public Product(Long id, String name, BigDecimal price, int quantity, String category, boolean active) {
         this.id = id;
         this.name = name;
         this.price = price;
@@ -19,7 +19,7 @@ public class Product {
         this.active = active;
     }
 
-    public Product getProductById(Long id) {
-        return this;
+    public String getName() {
+        return this.name;
     }
 }
