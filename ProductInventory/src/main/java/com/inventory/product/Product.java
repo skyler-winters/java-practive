@@ -1,4 +1,4 @@
-package src.main.java.com.inventory.product;
+package com.inventory.product;
 
 import java.math.BigDecimal;
 

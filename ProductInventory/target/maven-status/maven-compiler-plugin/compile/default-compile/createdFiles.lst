@@ -1,0 +1,4 @@
+com/inventory/product/Product.class
+com/inventory/inventory/BaseInterface.class
+com/inventory/Main.class
+com/inventory/inventory/InventoryService.class

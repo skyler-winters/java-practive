@@ -1,28 +1,24 @@
-package src.main.java.com.inventory.inventory;
-import src.main.java.com.inventory.product.*;
+package com.inventory.inventory;
+import com.inventory.product.Product;
 
-interface BaseInterface {
-    void insert(Product product);
+import java.util.List;
 
-    void update(Product product);
-
-    void getDetails();
-}
-
-public class InventoryService implements BaseInterface {
-    @Override
+public class InventoryService implements InventoryOptions {
     public void insert(Product product) {
     }
 
-    @Override
     public void update(Product product) {
     }
 
-    @Override
-    public void getDetails() {
+    public Product getProductDetails(Long productId) {
+        return null;
     }
 
-    void manageStock() {
+    public List<Product> getAllProducts() {
+        return null;
+    }
+
+    public void manageStock(Long productId, int quantity) {
     }
 
     void availableProducts() {
